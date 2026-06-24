@@ -1,0 +1,8 @@
+torch>=2.1
+transformers
+datasets
+tokenizers
+accelerate
+tqdm
+numpy
+sentencepiece
